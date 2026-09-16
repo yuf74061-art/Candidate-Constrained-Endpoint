@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "id": "corrected",
+      "source": "research/cc_egr_measurement_correction_20260908/results_verified/EXACT_TOPK_CORRECTED_RESULTS.csv",
+      "sha256": "04fc3f309e8968b7d3d19ac97a50cf5e27998707886cc2520efb9226f93bfd34",
+      "rows": 10000
+    },
+    {
+      "id": "simple",
+      "source": "research/cc_egr_final_experiment_completion_20260908/results/simple_heuristic_baselines.csv",
+      "sha256": "2cb69454d5f39db59c10aba7c8596a280b960ac5703e2c6e45429e45ccc8c56c",
+      "rows": 10000
+    },
+    {
+      "id": "null",
+      "source": "research/cc_egr_final_experiment_completion_20260908/results/multi_shuffle_endpoint_null.csv",
+      "sha256": "00041848c0bdb057db2c8d92679d8d4365e7f409ef10bd79c73d4b0547495745",
+      "rows": 20000
+    },
+    {
+      "id": "candidate",
+      "source": "research/cc_egr_final_experiment_completion_20260908/results/candidate_ratio_sensitivity.csv",
+      "sha256": "38d6fdec2c06d88799299c7e6f8eef4e4b4116a6ec37c48d274e75f5d3755307",
+      "rows": 8000
+    },
+    {
+      "id": "alert",
+      "source": "research/cc_egr_final_experiment_completion_20260908/results/alert_budget_sensitivity.csv",
+      "sha256": "3cb3208ff4e66795173da8ef3660c26c4b909fee7f7b5fc6fdb4e7cc9fdf3fa2",
+      "rows": 12000
+    },
+    {
+      "id": "sweep_intervals",
+      "source": "research/cc_egr_final_experiment_completion_20260908/results/PAIRED_COMPARISONS.csv",
+      "sha256": "6fe1c663a1ef0bf6f944a88d733069b17ab7cfc7ae89815cf22434b75594069a",
+      "rows": 264
+    },
+    {
+      "id": "temporal",
+      "source": "research/cc_egr_temporal_validation_20260911/results/combined_runs.csv",
+      "sha256": "4036e7c27e37f72fbd82b5a5dfeb76925931fe883a1e5886492620a3b13b9d5b",
+      "rows": 10000
+    },
+    {
+      "id": "ctu",
+      "source": "research/cc_egr_figures_final_20260913/data/ctu13/combined_runs.csv",
+      "sha256": "b74df4184ababa0f5ffc20d2259c2a6f574027f983796e40d8b0495abec7654c",
+      "rows": 4400
+    },
+    {
+      "id": "figure_a",
+      "source": "research/cc_egr_figures_final_20260913/data/original/confinement_deltas.csv",
+      "sha256": "16870ef740c8df392d3094902fa3ac8f1f458c15a1401735d1eeeaa3606d7584",
+      "rows": 12
+    },
+    {
+      "id": "figure_b",
+      "source": "research/cc_egr_figures_final_20260913/data/temporal/temporal_epsilon_intervals.csv",
+      "sha256": "94c8a942d238b8d03d85fcfbb0eaefcef1900712a99355e7bc64d33f2de26af3",
+      "rows": 8
+    },
+    {
+      "id": "expected_main",
+      "source": "research/cc_egr_figures_final_20260913/data/original/main_results.csv",
+      "sha256": "8e84fbb471a20dbefc8176e927f7dafd3cc49574ee84dd4db9ba94d632111f5f",
+      "rows": 5
+    },
+    {
+      "id": "expected_temporal",
+      "source": "research/cc_egr_temporal_validation_20260911/results/summary.csv",
+      "sha256": "0dca750b165edeff1141686f5140212239154967b1a760dbb84295c55a6b7528",
+      "rows": 5
+    },
+    {
+      "id": "expected_ctu",
+      "source": "research/cc_egr_figures_final_20260913/data/ctu13/summary.csv",
+      "sha256": "09a8ccd1747811f4a8080a9ed24fbae0fad0370b9d8a5524ff73459258e1f406",
+      "rows": 5
+    },
+    {
+      "id": "eligibility_temporal",
+      "source": "research/cc_egr_temporal_validation_20260911/results/SCENE_ELIGIBILITY.csv",
+      "sha256": "d112fb48aefa78654c68f48b41172dff5085a0cc0fd286beaaf713607af46881",
+      "rows": 25
+    },
+    {
+      "id": "eligibility_ctu",
+      "source": "research/cc_egr_figures_final_20260913/data/ctu13/SCENE_ELIGIBILITY.csv",
+      "sha256": "b9450769e9385ecb517bdecc88d9f54439f649bf737951d20427b6dfb1f8ca51",
+      "rows": 13
+    }
+  ],
+  "normalizer_sha256": "2afcb4d50a7c1f2fefa21c5fe0ab3461a7d753f6ebb136c87a5d97f0b8e31bfd",
+  "normalization": "build_evidence mapping: corrected main/flat/unrestricted, simple H3, ten-null metric mean",
+  "methods": [
+    "matched_flat",
+    "cc_egr",
+    "h3",
+    "unrestricted",
+    "shuffled"
+  ],
+  "metric_scale": "fractions; multiply differences by 100 for percentage points",
+  "excluded": "raw data, endpoints, host environment, logs, credentials, runtime, absolute paths",
+  "expected_comparability": {
+    "metric_atol": 1e-12,
+    "rtol": 0,
+    "cache_bytes": false,
+    "runtime": false
+  },
+  "outputs": {
+    "combined_runs.csv": {
+      "rows": 24400,
+      "sha256": "9171a3298e902cb7d901c433e8341d3c0bf3ffe4c6dd42fbdd6999cbd46fbd2c"
+    },
+    "candidate_sweep.csv": {
+      "rows": 8000,
+      "sha256": "2a2bff7d3022efab062285edb89cf214f8ae094c8d58acbe8836d3c9fcf56b9a"
+    },
+    "alert_sweep.csv": {
+      "rows": 12000,
+      "sha256": "61d3d2f5ec963016a8b069e4cb63154c883d577505a14443c6ae41b0126ecd88"
+    },
+    "frozen_sweep_intervals.csv": {
+      "rows": 21,
+      "sha256": "10368c02b5f8e5d47a4154253a1aea99b9709a5613d1f778e9251fd2478137de"
+    },
+    "figure2_intervals.csv": {
+      "rows": 20,
+      "sha256": "861a28fce71390bedd40db92e5f1bd502cc2691b528a154379817038324095bc"
+    },
+    "expected_summary.csv": {
+      "rows": 15,
+      "sha256": "9db425e3f0e6a52e0ddeb381b5a862581db34e18fa3e29cb1e050a310c958a21"
+    },
+    "scene_eligibility.csv": {
+      "rows": 38,
+      "sha256": "468295367ae127096477d0b6160ba2aceddd7a78e9c2f20a07a5cfa3ee51245e"
+    }
+  }
+}

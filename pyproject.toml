@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cc-egr"
+version = "0.1.0"
+description = "Reproducible candidate-constrained endpoint reranking experiments"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "Shihao Feng"}]
+dependencies = [
+  "numpy>=1.26,<3",
+  "pandas>=2.2,<3",
+  "scipy>=1.13,<2",
+  "scikit-learn>=1.5,<2",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7.4,<9"]
+
+[project.scripts]
+cc-egr-prepare = "cc_egr.prepare:main"
+cc-egr-run = "cc_egr.run:main"
+cc-egr-summarize = "cc_egr.summarize:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-ra"

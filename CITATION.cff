@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying manuscript when using this research code."
+type: software
+title: "CC-EGR"
+version: 0.1.0
+authors:
+  - family-names: Feng
+    given-names: Shihao
+abstract: "Reference code for candidate-constrained endpoint reranking with a host-report-level private prototype detector."

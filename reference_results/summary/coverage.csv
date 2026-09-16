@@ -1,0 +1,4 @@
+protocol,n_units,configurations,rows,expected_units,expected_rows,formal_complete
+ctu-temporal,11,880,4400,11,4400,True
+unsw-main,25,2000,10000,25,10000,True
+unsw-temporal,25,2000,10000,25,10000,True

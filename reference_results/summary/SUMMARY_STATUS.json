@@ -1,0 +1,26 @@
+{
+  "formal_complete": true,
+  "protocols": [
+    "ctu-temporal",
+    "unsw-main",
+    "unsw-temporal"
+  ],
+  "metric_tolerance": 1e-12,
+  "aggregation": "seeds/budgets within unit, equal weight across units; sample SD ddof=1",
+  "intervals": "descriptive paired unit bootstrap, 10000 draws; no multiple-test adjustment",
+  "byte_identical_cache_expected": false,
+  "runtime_parity_expected": false,
+  "reference_hashes_verified": true,
+  "comparison_scope": "formal_grid",
+  "frozen_summary_matches": true,
+  "reference_provenance_sha256": "a5c6a5d78a141deb05c38b4b215a9a5d01ba61405006387f6048bd1ec9a45d13",
+  "output_sha256": {
+    "unit_means.csv": "0c4011251bfa5add60b1a5ac9ff6b690384eae8d16ac1f25753ec785cf029767",
+    "summary.csv": "0f6615b22068b0ae2b921c44860985477261e88469798b9b4431b68596af264b",
+    "paired_comparisons.csv": "2b2accca32b58ffa66934803f6ec2cb79af9eda1cc60379454adaa4f5df0be9b",
+    "coverage.csv": "3cbc13df06a118f7d07a34f3e9528153c7e6c7bd87f50eff5409b912c75c1c33",
+    "expected_comparison.csv": "246f015d8f3ef850006ee62859efe8ea5c789ee5e694d555f74977e1c7cbd0bd",
+    "capacity_table.csv": "534115ffcfd98ca200e104854289d2d1e45d3ce848ea5ecaa74f9c8ce5c4d7bf",
+    "figure2_intervals.csv": "861a28fce71390bedd40db92e5f1bd502cc2691b528a154379817038324095bc"
+  }
+}
